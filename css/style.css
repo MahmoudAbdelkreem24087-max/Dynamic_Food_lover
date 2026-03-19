@@ -1,0 +1,153 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 80%;
+    margin: auto;
+    padding-top: 30px;
+}
+.offers{
+    height: 100vh;
+    background:linear-gradient(rgba(0,0,0,0.6),rgba(58, 52, 52, 0.6)), url(../images/offer-background.jpg);
+}
+.offer-items{
+    color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+       
+}
+.content{
+    margin-top: 30px;
+    text-align: center;
+}
+.content h1{
+    color: coral;
+    font-size: 50px;
+}
+.items{
+    display: flex;
+    margin-top: 120px;
+    justify-content: space-between;
+    position: relative;
+}
+.item{
+    width: 30%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+.item img{
+    width: 200px;
+    height: 200px;
+    margin-bottom: 30px;
+}
+.wrapper{
+    overflow: hidden;
+    width: 100%;
+}
+.item{
+    min-width: 100%;
+}
+.prev{
+    position: relative;
+    bottom: 250px;
+    width: 50px;
+    height: 50px;
+    background-color:rgb(49, 49, 39) ;
+    border-radius: 100%
+    
+}
+.next{
+    position: relative;
+    bottom: 250px;
+    left: 1000px;
+    width: 50px;
+    height: 50px;   
+    background-color:rgb(49, 49, 39) ;
+    border-radius: 100%
+}
+.prev:hover{
+    opacity: 0.5;
+    color: rgb(110, 52, 9);
+}
+.next:hover{
+    opacity: 0.5;
+    color: rgb(110, 52, 9);
+}
+.menu{
+    background-color: antiquewhite;
+}
+.menu-items{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+
+}
+.image{
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    margin-right: 20px;
+
+}
+.content-1{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+.content-3{
+    border-bottom: 1px dashed black;
+    height: 40%;
+    display: flex;
+    justify-content: space-between;
+
+}
+.p{
+padding-top: 15px;
+
+}
+.btn{
+    padding: 5px 10px;
+    border-radius: 15px;
+    background-color:darkgrey;
+    margin: auto;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    transition: 0.5s ease;
+
+}
+.btn:hover{
+    background-color: chocolate;
+    transform: translateY(-50%);
+}
+.div-btn{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+@media (max-width : 1000px){
+    .menu-items{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+
+
+}
+.content-1{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+        margin-top: 30px;
+}
+.p{
+padding-top: 0px;
+
+}
+}
+
+
